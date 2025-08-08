@@ -1,0 +1,22 @@
+{
+    "name": "UniClock",
+    "shortname": "UniClock",
+    "start_url": "/index.html",
+    "display": "standalone",
+    "Background_color": "#654A36",
+    "description": "Cronometro algum",
+    "icons":[
+        {
+            "src": "/icons/icons_512.png",
+            "size": "512x512",
+            "type:": "image/png"
+        },
+
+        {
+            "src": "/icons/icons_198.png",
+            "size": "198x198",
+            "type:": "image/png"
+
+        }
+    ]
+}
